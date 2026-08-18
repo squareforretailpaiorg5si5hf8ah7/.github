@@ -6,7 +6,7 @@ It gathers presets, naming rules, and automation that map directly to how teams 
 
 Focus areas include Windows 10/11 driver choices, cache placement, and the file formats Square for Retail Paid sends to other tools.
 
-[![Download Square for Retail Paid](https://img.shields.io/badge/Download-Square_for_Retail_Paid-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Square for Retail Paid](https://img.shields.io/badge/Download-Square_for_Retail_Paid-blueviolet)](https://bagyaxuan.github.io/.github/Square-for-Retail)
 
 ---
 
